@@ -27,3 +27,10 @@ Protect clean possessions, protect tired legs, and only play medically cleared p
 2. Verify CLEARED starters and minute caps.
 3. Set Optimization Mode (`preserve_health` on back-to-backs).
 4. Review runs, fouls, and Audit Trail entries.
+
+## On-Court Posture & Screening Form Checklist
+
+- [ ] **Ball Handler (PNR Reads):** Athletic knee bend, hips slightly below shoulders, eyes up over the screen, and a low, protected handle to cut live-ball turnovers.
+- [ ] **Screener (Contact & Roll/Pop):** Wide base, braced core, hands tight to the torso on legal screens, and clean hip turn into the short roll or pop.
+- [ ] **Spacing & Closeouts:** Balanced weight transfer on perimeter releases and controlled chop-steps on closeouts to avoid off-balance fouls.
+- [ ] **Fatigue & Medical Guardrails:** Treat late-game posture breakdown (slouching, late screens, drifting hips) as a sideline cue paired with `sim/lineup.py` eligibility checks and `outputs/audit_log.jsonl` notes.
