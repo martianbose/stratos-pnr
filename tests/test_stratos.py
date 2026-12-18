@@ -137,3 +137,37 @@ def test_invalid_stream_urls_are_rejected():
     ]
     for url in invalid_urls:
         assert is_valid_embed_url(url) is False
+
+
+def test_render_play_mp4_fallback_and_ffmpeg_path(tmp_path: Path, monkeypatch):
+    # 1. Missing ffmpeg -> deterministic offline fallback
+    monkeypatch.setattr(shutil, "which", lambda _cmd: None)
+    fallback_clip = render_play_mp4("Short Roll Kick", tmp_path / "fallback.mp4", frames=6, fps=6)
+    assert fallback_clip.exists()
+    fallback_bytes = fallback_clip.read_bytes()
+    assert fallback_bytes.startswith(b"\x00\x00\x00\x18ftypmp42")
+    assert b"STRATOS_CLIP:Short Roll Kick:FRAMES=6" in fallback_bytes
+
+    # 2. Available ffmpeg + matplotlib -> real MP4 encoding path
+    fake_ffmpeg = tmp_path / "fake_ffmpeg"
+    fake_ffmpeg.write_text("#!/bin/sh\nexit 0\n", encoding="utf-8")
+    fake_ffmpeg.chmod(0o755)
+    monkeypatch.setattr(shutil, "which", lambda cmd: str(fake_ffmpeg) if cmd == "ffmpeg" else None)
+
+    def fake_run(cmd, capture_output=True, text=True, check=False):
+        out_file = Path(cmd[-1])
+        out_file.write_bytes(b"\x00\x00\x00\x18ftypmp42" + b"X" * 2048)
+
+        class Proc:
+            returncode = 0
+            stderr = ""
+
+        return Proc()
+
+    import subprocess
+
+    monkeypatch.setattr(subprocess, "run", fake_run)
+    encoded_clip = render_play_mp4("Ghost Pop", tmp_path / "encoded.mp4", frames=8, fps=6)
+    assert encoded_clip.exists()
+    assert encoded_clip.stat().st_size > 1024
+    assert encoded_clip.read_bytes() != fallback_bytes
