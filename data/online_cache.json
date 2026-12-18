@@ -1,0 +1,118 @@
+{
+  "updated_utc": "2026-12-18T00:00:00Z",
+  "news": [
+    {
+      "published_utc": "2026-12-17T18:30:00Z",
+      "category": "transfer",
+      "headline": "Portal guard enters evaluation window seeking high-efficiency PNR system",
+      "team": "Duke / Portal",
+      "source": "NCAAB Wire"
+    },
+    {
+      "published_utc": "2026-12-17T14:10:00Z",
+      "category": "squad_report",
+      "headline": "Starting big cleared for 22-minute cap; back-to-back contact reduced",
+      "team": "Apex HC",
+      "source": "Team Ops"
+    },
+    {
+      "published_utc": "2026-12-16T21:00:00Z",
+      "category": "trade",
+      "headline": "Two-way wing swap rumored to boost corner spacing and low-TO ball security",
+      "team": "League Desk",
+      "source": "Hoops Intel"
+    },
+    {
+      "published_utc": "2026-12-16T11:45:00Z",
+      "category": "news",
+      "headline": "Late-season margin models favor short-roll reads over high-contact lobs",
+      "team": "Analytics",
+      "source": "Court Lab"
+    }
+  ],
+  "college_rosters": [
+    {
+      "player_id": "C01",
+      "name": "Evan Lind",
+      "school": "UConn",
+      "conference": "Big East",
+      "role": "ball_handler",
+      "portal_status": "Enrolled",
+      "pnr_xppp": 1.33,
+      "turnover_rate": 0.08,
+      "read_accuracy": 0.84,
+      "injury_risk_pct": 9.0
+    },
+    {
+      "player_id": "C02",
+      "name": "Darius Cole",
+      "school": "Kansas",
+      "conference": "Big 12",
+      "role": "screener",
+      "portal_status": "Entered",
+      "pnr_xppp": 1.29,
+      "turnover_rate": 0.1,
+      "read_accuracy": 0.78,
+      "injury_risk_pct": 12.5
+    },
+    {
+      "player_id": "C03",
+      "name": "Mateo Silva",
+      "school": "Gonzaga",
+      "conference": "WCC",
+      "role": "spacer",
+      "portal_status": "Enrolled",
+      "pnr_xppp": 1.27,
+      "turnover_rate": 0.07,
+      "read_accuracy": 0.81,
+      "injury_risk_pct": 8.0
+    },
+    {
+      "player_id": "C04",
+      "name": "Jaden Park",
+      "school": "Purdue",
+      "conference": "Big Ten",
+      "role": "big",
+      "portal_status": "Committed",
+      "pnr_xppp": 1.25,
+      "turnover_rate": 0.11,
+      "read_accuracy": 0.76,
+      "injury_risk_pct": 15.0
+    }
+  ],
+  "academy": [
+    {
+      "prospect_id": "A01",
+      "name": "Liam Chen",
+      "cohort": "U18",
+      "role": "ball_handler",
+      "ovr": 78.0,
+      "potential": 91.0,
+      "read_accuracy": 0.8,
+      "turnover_rate": 0.09,
+      "cleared_for_contact": true
+    },
+    {
+      "prospect_id": "A02",
+      "name": "Nadia Mensah",
+      "cohort": "U18",
+      "role": "spacer",
+      "ovr": 76.0,
+      "potential": 89.0,
+      "read_accuracy": 0.77,
+      "turnover_rate": 0.08,
+      "cleared_for_contact": true
+    },
+    {
+      "prospect_id": "A03",
+      "name": "Owen Gallagher",
+      "cohort": "U16",
+      "role": "screener",
+      "ovr": 71.0,
+      "potential": 87.0,
+      "read_accuracy": 0.72,
+      "turnover_rate": 0.12,
+      "cleared_for_contact": false
+    }
+  ]
+}

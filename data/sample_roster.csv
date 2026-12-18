@@ -1,0 +1,11 @@
+player_id,name,role,resting_hr,hrv_ms,session_rpe,minutes,cmj_delta_pct,decel_load,pnr_xppp,turnover_rate,read_accuracy,violations,suspended,medical_status,cleared_by_md,clearance_expiry_date,minute_cap,condition_note
+P01,Marcus Vance,ball_handler,54,72,5.5,26,1.2,42,1.31,0.09,0.82,0,false,CLEARED,true,2027-06-30,,
+P02,Devon Brooks,screener,59,64,6.2,28,-2.5,56,1.29,0.11,0.76,1,false,LIMITED_MINUTES,true,2027-04-15,22,Knee tendinopathy - cap paint traffic
+P03,Elena Novak,spacer,56,70,4.8,24,0.8,38,1.26,0.08,0.79,0,false,CLEARED,true,2027-08-01,,
+P04,Tariq Al-Mansoor,wing,57,66,5.4,25,-1.1,46,1.22,0.12,0.74,2,false,CLEARED,true,2027-05-20,,
+P05,Jalen Mercer,big,61,58,6.8,27,-5.4,63,1.18,0.15,0.68,1,false,CLEARED,true,2027-03-31,,
+P06,Sora Takahashi,ball_handler,55,74,4.2,18,2.0,33,1.24,0.10,0.77,0,false,CLEARED,true,2027-09-01,,
+P07,Caleb Morales,wing,64,42,7.9,31,-8.8,74,1.14,0.18,0.64,3,false,NON_CONTACT_ONLY,true,2027-02-01,0,Ankle sprain RTP Stage 3
+P08,Noah Lindqvist,big,60,61,5.1,20,-0.4,44,1.21,0.11,0.73,0,false,CONCUSSION_PROTOCOL,false,2026-11-01,0,Concussion protocol - MD signoff required
+P09,Amara Okafor,spacer,58,68,5.0,22,0.5,40,1.25,0.09,0.75,0,true,CLEARED,true,2027-07-15,,
+P10,Devon Reyes,screener,57,69,4.9,21,0.9,41,1.23,0.10,0.74,0,false,CLEARED,true,2027-06-01,,

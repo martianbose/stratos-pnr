@@ -1,0 +1,8 @@
+{
+  "provider": "ncaa_portal_feed_example",
+  "feed_url": "https://api.example.com/v1/stratos/intel.json",
+  "auth_header": "Authorization",
+  "token_env_var": "STRATOS_FEED_TOKEN",
+  "cache_ttl_seconds": 900,
+  "stream_fallback_hls": "https://cdn.example.com/live/court1.m3u8"
+}

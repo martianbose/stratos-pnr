@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+outputs/*.mp4
+outputs/*.jsonl
+.DS_Store

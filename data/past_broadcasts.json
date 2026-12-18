@@ -1,0 +1,51 @@
+[
+  {
+    "game_id": "G2026-12-10-APEX",
+    "date": "2026-12-10",
+    "opponent": "Apex HC",
+    "defense_faced": "Blitz",
+    "final_score": "98-94",
+    "margin": 4,
+    "stream_url": "https://example.com/archive/apex-hc.mp4",
+    "clutch_moments": [
+      {
+        "quarter": 4,
+        "clock": "0:48",
+        "situation": "Up 2 vs Blitz, backcourt trap",
+        "play_called": "Short Roll Kick",
+        "outcome": "+3 PTS",
+        "turnover": false,
+        "lesson": "Hit the short-roll outlet before the second defender sets; avoid cross-court skips."
+      },
+      {
+        "quarter": 4,
+        "clock": "0:19",
+        "situation": "Up 3, opponent in bonus, 8-0 run",
+        "play_called": "Strategic Foul (Clock)",
+        "outcome": "STOPPED",
+        "turnover": false,
+        "lesson": "Use a foul to give earlier in the quarter before entering the bonus."
+      }
+    ]
+  },
+  {
+    "game_id": "G2026-12-04-KRONOS",
+    "date": "2026-12-04",
+    "opponent": "Kronos United",
+    "defense_faced": "Drop",
+    "final_score": "104-91",
+    "margin": 13,
+    "stream_url": "https://example.com/archive/kronos.mp4",
+    "clutch_moments": [
+      {
+        "quarter": 3,
+        "clock": "2:15",
+        "situation": "Back-to-back fatigue, Drop coverage",
+        "play_called": "Ghost PNR Pop",
+        "outcome": "+2 PTS",
+        "turnover": false,
+        "lesson": "Slip early to save screener decel load while still punishing deep drop."
+      }
+    ]
+  }
+]
