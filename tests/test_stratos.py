@@ -94,3 +94,46 @@ def test_live_broadcast_film_room_and_renderer(tmp_path: Path):
     assert len(suggest_clutch_improvisations(games, defense="Blitz", quarter=4, score_margin=3)) >= 1
     clip = render_play_mp4("Short Roll Kick", tmp_path / "clip.mp4")
     assert clip.exists()
+
+
+def test_audit_log_appends_multiple_jsonl_entries(tmp_path: Path):
+    log_file = tmp_path / "audit_trail.jsonl"
+    entry_1 = make_audit_entry("coach", "blocked_override", "P07 blocked by medical gate")
+    entry_2 = make_audit_entry("coach", "foul_call", "CLOCK_STOP: Late tight lead")
+
+    append_audit_log(log_file, entry_1)
+    append_audit_log(log_file, entry_2)
+
+    lines = log_file.read_text(encoding="utf-8").splitlines()
+    assert len(lines) == 2
+
+    parsed = [json.loads(line) for line in lines]
+    assert [item["event_type"] for item in parsed] == ["blocked_override", "foul_call"]
+    assert all(item["actor"] == "coach" and item["timestamp_utc"] for item in parsed)
+
+
+def test_academy_promotion_deduplicates_existing_prospect(tmp_path: Path):
+    roster_copy = tmp_path / "roster.csv"
+    shutil.copyfile(ROOT / "data/sample_roster.csv", roster_copy)
+
+    grad = AcademyProspect("A04", "Maya Patel", "U18", "spacer", 75.0, 89.0, 0.78, 0.09, True)
+    append_promoted_player_to_csv(roster_copy, grad)
+    append_promoted_player_to_csv(roster_copy, grad)
+
+    roster = load_roster_csv(roster_copy)
+    matching_ids = [v.player_id for _, _, v in roster if v.player_id == "A04"]
+    assert matching_ids == ["A04"]
+
+
+def test_invalid_stream_urls_are_rejected():
+    invalid_urls = [
+        "",
+        "   ",
+        "javascript:alert(1)",
+        "data:text/html,<script>alert(1)</script>",
+        "file:///Users/bose/secret.mp4",
+        "ftp://cdn.example.com/live.m3u8",
+        "rtsp://cdn.example.com/live",
+    ]
+    for url in invalid_urls:
+        assert is_valid_embed_url(url) is False
