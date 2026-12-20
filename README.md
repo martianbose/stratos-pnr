@@ -28,3 +28,23 @@ stratos_pnr/
 ├── tests/
 │   └── test_stratos.py           # Pytest suite (engine, roster, URLs, renderer)
 └── .github/workflows/ci.yml      # GitHub Actions compile + pytest CI
+
+## Performance Optimization & Clean-Play Strategy
+
+**Stratos-PNR** is designed not only to react to individual possessions, but to compound advantages across four quarters—optimizing shot quality, fatigue management, and turnover control so teams build and hold a comfortable margin while playing disciplined, clean basketball.
+
+### Core Objectives
+- **Comfortable margin management:** Prioritize repeatable high-efficiency actions and protect leads with low-variance sets rather than forced hero ball.
+- **Clean-play discipline:** Minimize live-ball turnovers, illegal screens, reach-in fouls, and transition-leakout errors.
+- **Sustainable stamina & gating:** Balance lineup power against minutes caps, foul-trouble thresholds, and medical flags so closing units stay sharp.
+
+### Operational Pillars
+- **Shot & PNR quality over volume:** Rank pick-and-roll calls by expected points per possession, secondary swing probability, and spacing integrity.
+- **Turnover & foul containment:** Penalize high-risk reads and aggressive closeouts in late-game or lead-protection modes.
+- **Staggered rotation & recovery:** Use roster/medical gating to stagger primary handlers and rim protectors.
+- **Film-to-floor verification:** Render annotated court clips highlighting both advantage creation and clean-play breakdowns.
+
+### Audit & Accountability Metrics
+- **Offensive cleanliness:** Turnover rate, live-ball turnover share, assist-to-turnover ratio, and PNR shot quality.
+- **Defensive cleanliness:** Non-shooting fouls, opponent second-chance points, transition points conceded, and rotation recovery.
+- **Gate adherence:** Share of lineups within medical/minutes rules and logged rationale for any manual override.
