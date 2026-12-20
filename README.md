@@ -48,3 +48,7 @@ stratos_pnr/
 - **Offensive cleanliness:** Turnover rate, live-ball turnover share, assist-to-turnover ratio, and PNR shot quality.
 - **Defensive cleanliness:** Non-shooting fouls, opponent second-chance points, transition points conceded, and rotation recovery.
 - **Gate adherence:** Share of lineups within medical/minutes rules and logged rationale for any manual override.
+
+## License
+
+Released under the [MIT License](LICENSE). This license applies to the source code and documentation only—not to third-party broadcast feeds, tracking datasets, or roster/medical records.
