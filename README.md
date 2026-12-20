@@ -52,3 +52,7 @@ stratos_pnr/
 ## License
 
 Released under the [MIT License](LICENSE). This license applies to the source code and documentation only—not to third-party broadcast feeds, tracking datasets, or roster/medical records.
+
+## Orchestrated Execution
+
+Every possession is designed to be well orchestrated and appealing to watch—built on clean spacing, purposeful ball and player movement, sharp pick-and-roll reads, and tempo shifts rather than stagnant isolation or aimless perimeter swings. Sets scale with game state so the team builds and protects a comfortable margin while managing foul trouble, turnovers, and late-game stamina.
