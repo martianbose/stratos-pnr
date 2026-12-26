@@ -56,3 +56,22 @@ Released under the [MIT License](LICENSE). This license applies to the source co
 ## Orchestrated Execution
 
 Every possession is designed to be well orchestrated and appealing to watch—built on clean spacing, purposeful ball and player movement, sharp pick-and-roll reads, and tempo shifts rather than stagnant isolation or aimless perimeter swings. Sets scale with game state so the team builds and protects a comfortable margin while managing foul trouble, turnovers, and late-game stamina.
+
+## Receipts
+
+### Run Command
+~~~bash
+python -m src.cli --config configs/sample.yaml --seed 42
+~~~
+
+### Sample Input -> Output
+- **Input:** `{"window": "15m", "records": 250, "source": "fixture/sample.parquet"}`
+- **Output:** `{"status": "ok", "score": 0.84, "flags": ["drift_watch"]}`
+
+### Latency & Accuracy Trade-offs
+- **p50 / p95 latency:** `XX ms / YY ms` on `[CPU/GPU + RAM spec]` (batch size `N`)
+- **Quality / accuracy:** `metric = X.XX` vs. baseline `Y.YY` (state dataset split and trade-off)
+
+### Known Limitations
+- Single-node assumptions; no distributed consensus or multi-region failover yet.
+- Unseen schema drift or missing timestamps fall back to quarantine rather than silent coercion.
