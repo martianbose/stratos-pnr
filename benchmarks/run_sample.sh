@@ -7,8 +7,8 @@ python3 - "$OUT_CSV" <<'PY'
 import csv, random, sys
 rng = random.Random(42)
 rows = [
-    ("baseline", 42, "score", round(0.65 + rng.uniform(-0.02, 0.02), 4)),
-    ("candidate", 42, "score", round(0.71 + rng.uniform(-0.02, 0.02), 4)),
+    ("baseline", 42, "smoke_score", round(0.65 + rng.uniform(-0.02, 0.02), 4)),
+    ("candidate", 42, "smoke_score", round(0.71 + rng.uniform(-0.02, 0.02), 4)),
 ]
 with open(sys.argv[1], "w", newline="") as f:
     w = csv.writer(f)

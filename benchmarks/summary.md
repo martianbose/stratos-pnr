@@ -2,4 +2,4 @@
 
 - **Repro Command:** `bash benchmarks/run_sample.sh`
 - **Output Artifact:** `benchmarks/metrics.csv`
-- **Status:** Deterministic smoke scaffold — replace synthetic rows with domain evaluation runs.
+- **Provenance:** Synthetic smoke fixture (seed 42) — swap for domain evaluation run once wired.
