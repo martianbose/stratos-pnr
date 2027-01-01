@@ -1,0 +1,3 @@
+variant,seed,metric_name,value
+baseline,42,score,0.6556
+candidate,42,score,0.691

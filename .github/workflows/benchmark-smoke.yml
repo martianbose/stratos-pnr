@@ -1,0 +1,20 @@
+name: Benchmark Smoke
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run deterministic benchmark smoke check
+        run: bash benchmarks/run_sample.sh
+      - name: Verify metrics artifact is non-empty
+        run: test -s benchmarks/metrics.csv
